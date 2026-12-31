@@ -2,10 +2,26 @@
 
 Minimal monochrome focus wallpaper and 9 real-time widgets for every Chrome New Tab.
 
-- **Live Website**: https://bhushcodes.github.io/bwallpaperwebsite/
-- **Download Latest Release**: [bwallpapertab.zip (v1.0.0)](https://github.com/bhushcodes/bwallpapertab/releases/latest/download/bwallpapertab.zip)
-- **Main App Repository (macOS & Android)**: https://github.com/bhushcodes/bwallpaper
-- **Website Repository**: https://github.com/bhushcodes/bwallpaperwebsite
+<p>
+  <a href="https://github.com/bhushcodes/bwallpapertab/releases/latest/download/bwallpapertab.zip" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Download-v1.0.0%20(.zip)-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download bwallpapertab" />
+  </a>
+  <a href="https://bhushcodes.github.io/bwallpaperwebsite/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Website-bwallpaper-0A0B0D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  <a href="https://github.com/bhushcodes/bwallpaper" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Mac%20%26%20Android-bwallpaper-181717?style=for-the-badge&logo=github&logoColor=white" alt="bwallpaper Repo" />
+  </a>
+  <a href="https://instagram.com/bhushverse" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Instagram-%40bhushverse-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @bhushverse" />
+  </a>
+  <a href="https://github.com/bhushcodes" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-%40bhushcodes-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub @bhushcodes" />
+  </a>
+  <a href="https://onlychai.neocities.org/support?name=Bhushan%20Pawar&upi=7219678798%40yespop" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Support-OnlyChai-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="OnlyChai Support" />
+  </a>
+</p>
 
 ## Features
 
@@ -27,9 +43,3 @@ Minimal monochrome focus wallpaper and 9 real-time widgets for every Chrome New 
 3. Open `chrome://extensions` in Chrome.
 4. Enable **Developer mode** (top-right).
 5. Click **Load unpacked** and select the unzipped folder.
-
-## Connect & Support
-
-- **GitHub**: [@bhushcodes](https://github.com/bhushcodes)
-- **Instagram**: [@bhushverse](https://instagram.com/bhushverse)
-- **Support via OnlyChai**: [Support Bhushan Pawar](https://onlychai.neocities.org/support?name=Bhushan%20Pawar&upi=7219678798%40yespop)
